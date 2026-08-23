@@ -118,3 +118,23 @@ This project was developed during my **BCA academic journey** and helped me gain
 **Swastik Nanda**
 
 BCA Graduate | MCA Student at KIIT University
+
+## 📸 Screenshots
+
+### Activity Dashboard
+
+The main dashboard displays existing activities with options to edit, delete, and search records.
+
+![Activity Dashboard](screenshots/dashboard.png)
+
+### Edit Activity
+
+Activities can be updated through the edit interface.
+
+![Edit Activity](screenshots/edit-activity.png)
+
+### Add New Activity
+
+New activities can be added with an activity title and description.
+
+![Add New Activity](screenshots/add-activity.png)
